@@ -1,0 +1,20 @@
+{
+  "name": "C#/.NET",
+  "id": "csharp",
+  "description": "C# and .NET projects",
+  "detection": {
+    "files": ["*.csproj", "*.sln", "*.fsproj", "global.json"],
+    "extensions": [".cs", ".fs"]
+  },
+  "watch": {
+    "extensions": [".cs", ".fs", ".vb", ".csproj", ".fsproj", ".sln", ".json", ".xml", ".config", ".md", ".razor", ".cshtml"],
+    "folders": ["src", "lib", "tests", "test", "docs"],
+    "exclude_folders": ["bin", "obj", ".vs", "packages", "node_modules", ".git", "TestResults"],
+    "exclude_patterns": ["*.dll", "*.exe", "*.pdb", "*.cache", "*.log", "*.tmp", "*.user"]
+  },
+  "backup": {
+    "folders": ["src", "lib", "tests", "test", "docs"],
+    "files": ["*.sln", "*.csproj", "README.md", "LICENSE", "Directory.Build.props", "global.json"]
+  },
+  "max_file_size_kb": 500
+}

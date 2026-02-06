@@ -1,0 +1,20 @@
+{
+  "name": "Python",
+  "id": "python",
+  "description": "Python projects (pip, poetry, conda)",
+  "detection": {
+    "files": ["setup.py", "pyproject.toml", "requirements.txt", "Pipfile", "setup.cfg"],
+    "extensions": [".py"]
+  },
+  "watch": {
+    "extensions": [".py", ".pyi", ".pyx", ".pxd", ".json", ".yaml", ".yml", ".toml", ".md", ".txt", ".rst", ".cfg", ".ini", ".env.example"],
+    "folders": ["src", "lib", "app", "tests", "test", "docs", "scripts"],
+    "exclude_folders": ["__pycache__", ".venv", "venv", "env", ".env", ".eggs", "*.egg-info", "dist", "build", ".tox", ".pytest_cache", ".mypy_cache", ".ruff_cache", "htmlcov", ".coverage", "node_modules", ".git"],
+    "exclude_patterns": ["*.pyc", "*.pyo", "*.pyd", "*.egg", "*.whl", "*.so", "*.log", "*.tmp", "*.bak"]
+  },
+  "backup": {
+    "folders": ["src", "lib", "app", "tests", "test", "docs", "scripts"],
+    "files": ["setup.py", "pyproject.toml", "requirements.txt", "README.md", "LICENSE", ".env.example", "Makefile"]
+  },
+  "max_file_size_kb": 500
+}

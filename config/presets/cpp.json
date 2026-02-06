@@ -1,0 +1,20 @@
+{
+  "name": "C/C++",
+  "id": "cpp",
+  "description": "C and C++ projects (CMake, Visual Studio, Make)",
+  "detection": {
+    "files": ["CMakeLists.txt", "Makefile", "*.vcxproj", "*.sln", "configure.ac"],
+    "extensions": [".cpp", ".c", ".hpp", ".h"]
+  },
+  "watch": {
+    "extensions": [".c", ".cpp", ".cxx", ".cc", ".h", ".hpp", ".hxx", ".hh", ".inl", ".tpp", ".json", ".md", ".txt", ".cmake", ".in"],
+    "folders": ["src", "source", "include", "lib", "tests", "test", "docs", "doc"],
+    "exclude_folders": ["build", "cmake-build-debug", "cmake-build-release", "out", ".vs", "x64", "x86", "Debug", "Release", "bin", "obj", "node_modules", ".git", "vendor", "third_party", "thirdparty", "external", "deps", "dependencies", "*-sdk-*", "*-SDK-*", "sdk", "SDK"],
+    "exclude_patterns": ["*.o", "*.obj", "*.exe", "*.dll", "*.so", "*.dylib", "*.a", "*.lib", "*.pdb", "*.ilk", "*.exp", "*.idb", "*.pch", "*.ipch", "*.tlog", "*.log", "*.tmp", "*.bak"]
+  },
+  "backup": {
+    "folders": ["src", "source", "include", "lib", "tests", "test", "docs", "doc", "cmake"],
+    "files": ["CMakeLists.txt", "Makefile", "README.md", "LICENSE", ".clang-format", ".clang-tidy"]
+  },
+  "max_file_size_kb": 500
+}

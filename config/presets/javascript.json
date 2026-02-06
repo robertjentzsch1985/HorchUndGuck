@@ -1,0 +1,20 @@
+{
+  "name": "JavaScript/TypeScript",
+  "id": "javascript",
+  "description": "JavaScript and TypeScript projects (Node.js, React, Vue, etc.)",
+  "detection": {
+    "files": ["package.json", "tsconfig.json", "jsconfig.json", ".npmrc", "yarn.lock"],
+    "extensions": [".js", ".ts", ".jsx", ".tsx"]
+  },
+  "watch": {
+    "extensions": [".js", ".jsx", ".ts", ".tsx", ".mjs", ".cjs", ".json", ".md", ".css", ".scss", ".sass", ".less", ".html", ".vue", ".svelte", ".astro"],
+    "folders": ["src", "lib", "app", "components", "pages", "public", "static", "tests", "test", "__tests__", "spec", "docs"],
+    "exclude_folders": ["node_modules", "dist", "build", ".next", ".nuxt", ".output", "coverage", ".cache", ".parcel-cache", ".turbo", ".vercel", ".git"],
+    "exclude_patterns": ["*.min.js", "*.min.css", "*.map", "*.chunk.js", "package-lock.json", "yarn.lock", "pnpm-lock.yaml", "*.log", "*.tmp"]
+  },
+  "backup": {
+    "folders": ["src", "lib", "app", "components", "pages", "public", "tests", "test", "docs"],
+    "files": ["package.json", "tsconfig.json", "README.md", "LICENSE", ".env.example", "vite.config.js", "next.config.js", "webpack.config.js"]
+  },
+  "max_file_size_kb": 500
+}

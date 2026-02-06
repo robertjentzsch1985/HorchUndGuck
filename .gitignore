@@ -1,0 +1,32 @@
+# Runtime data (created automatically)
+data/
+data/*
+
+# Shadow copies
+data/shadow/
+
+# PID files
+*.pid
+
+# Log files
+*.log
+
+# Backup folder (user creates this outside the tool)
+Backup/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp

@@ -1,0 +1,20 @@
+{
+  "name": "Generic",
+  "id": "generic",
+  "description": "Generic project (fallback for unknown project types)",
+  "detection": {
+    "files": [],
+    "extensions": []
+  },
+  "watch": {
+    "extensions": [".md", ".txt", ".json", ".yaml", ".yml", ".xml", ".ini", ".cfg", ".conf", ".toml", ".env.example", ".sh", ".bat", ".cmd", ".ps1"],
+    "folders": ["src", "lib", "app", "docs", "config", "scripts"],
+    "exclude_folders": [".git", ".svn", ".hg", "node_modules", "__pycache__", "venv", ".venv", "build", "dist", "out", "target", "bin", "obj"],
+    "exclude_patterns": ["*.log", "*.tmp", "*.bak", "*.swp", "*~", ".DS_Store", "Thumbs.db"]
+  },
+  "backup": {
+    "folders": ["src", "lib", "app", "docs", "config", "scripts"],
+    "files": ["README.md", "LICENSE", "Makefile", "*.md"]
+  },
+  "max_file_size_kb": 500
+}

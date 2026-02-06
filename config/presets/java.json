@@ -1,0 +1,20 @@
+{
+  "name": "Java/Kotlin",
+  "id": "java",
+  "description": "Java and Kotlin projects (Maven, Gradle)",
+  "detection": {
+    "files": ["pom.xml", "build.gradle", "build.gradle.kts", "settings.gradle", ".mvn"],
+    "extensions": [".java", ".kt", ".kts"]
+  },
+  "watch": {
+    "extensions": [".java", ".kt", ".kts", ".xml", ".properties", ".yaml", ".yml", ".json", ".md", ".gradle"],
+    "folders": ["src", "lib", "test", "tests", "docs"],
+    "exclude_folders": ["target", "build", "out", ".gradle", ".idea", "bin", ".mvn", "node_modules", ".git"],
+    "exclude_patterns": ["*.class", "*.jar", "*.war", "*.ear", "*.log", "*.tmp", "*.bak"]
+  },
+  "backup": {
+    "folders": ["src", "lib", "test", "tests", "docs"],
+    "files": ["pom.xml", "build.gradle", "build.gradle.kts", "settings.gradle", "README.md", "LICENSE"]
+  },
+  "max_file_size_kb": 500
+}

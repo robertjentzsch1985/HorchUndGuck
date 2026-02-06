@@ -1,0 +1,105 @@
+{
+  "$schema": "hug.config.schema.json",
+  "version": "2.0",
+
+  "project": {
+    "name": "myproject",
+    "language": "generic",
+    "description": "My project description",
+    "root": ".."
+  },
+
+  "backup": {
+    "destination": "../Backup",
+    "prefix": "myproject",
+    "folders_to_backup": ["source", "docs"],
+    "files_to_backup": ["README.md"],
+    "compression": "optimal",
+    "include_manifest": true,
+    "include_diffs": true,
+    "max_changed_in_manifest": 500,
+    "auto_backup": {
+      "enabled": false,
+      "interval_minutes": 60,
+      "require_changes": true
+    }
+  },
+
+  "watch": {
+    "enabled": true,
+    "interval_seconds": 5,
+    "max_file_size_kb": 500,
+    "folders": [
+      { "path": "source", "recursive": true },
+      { "path": "docs", "recursive": true }
+    ],
+    "extensions": [
+      ".c", ".cpp", ".h", ".hpp",
+      ".py", ".js", ".ts", ".jsx", ".tsx",
+      ".java", ".kt", ".rs", ".go",
+      ".cs", ".rb", ".php",
+      ".json", ".yaml", ".yml", ".xml",
+      ".md", ".txt"
+    ],
+    "exclude_folders": [
+      "build", "dist", "out", "target",
+      "node_modules", ".git", ".svn",
+      "vendor", "third_party", "external",
+      "__pycache__", ".venv", "venv",
+      "bin", "obj", "Debug", "Release"
+    ],
+    "exclude_patterns": [
+      "*.o", "*.obj", "*.exe", "*.dll", "*.so", "*.dylib",
+      "*.a", "*.lib", "*.pdb", "*.log", "*.tmp", "*.bak"
+    ]
+  },
+
+  "diff": {
+    "enabled": true,
+    "context_lines": 3,
+    "max_diff_lines": 500,
+    "ignore_whitespace": false
+  },
+
+  "archive": {
+    "enabled": true,
+    "keep_daily": 7,
+    "keep_weekly": 4
+  },
+
+  "output": {
+    "language": "en",
+    "colors": true,
+    "verbose": false,
+    "json_mode": false,
+    "truncate_paths": true,
+    "max_list_items": 200
+  },
+
+  "status": {
+    "max_changed_files": 100,
+    "show_full_paths": false
+  },
+
+  "log": {
+    "max_entries": 100,
+    "group_by_session": true
+  },
+
+  "claude": {
+    "auto_start_watcher": true,
+    "show_reminders": true,
+    "reminder_threshold_minutes": 30
+  },
+
+  "planning": {
+    "enabled": true,
+    "track_progress": true,
+    "patterns": ["*_Plan*.md", "TODO.md", "ROADMAP.md"]
+  },
+
+  "duplicate_filter": {
+    "enabled": true,
+    "timeout_seconds": 10
+  }
+}

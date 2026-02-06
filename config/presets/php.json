@@ -1,0 +1,20 @@
+{
+  "name": "PHP",
+  "id": "php",
+  "description": "PHP projects (Laravel, Symfony, WordPress)",
+  "detection": {
+    "files": ["composer.json", "artisan", "index.php"],
+    "extensions": [".php"]
+  },
+  "watch": {
+    "extensions": [".php", ".blade.php", ".twig", ".json", ".yaml", ".yml", ".md", ".xml", ".env.example"],
+    "folders": ["app", "src", "lib", "config", "resources", "routes", "tests", "docs"],
+    "exclude_folders": ["vendor", "node_modules", "storage", "bootstrap/cache", ".git"],
+    "exclude_patterns": ["composer.lock", "*.log", "*.tmp", "*.bak"]
+  },
+  "backup": {
+    "folders": ["app", "src", "lib", "config", "resources", "routes", "tests", "docs", "database"],
+    "files": ["composer.json", "README.md", "LICENSE", ".env.example", "artisan"]
+  },
+  "max_file_size_kb": 500
+}

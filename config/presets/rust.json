@@ -1,0 +1,20 @@
+{
+  "name": "Rust",
+  "id": "rust",
+  "description": "Rust projects (Cargo)",
+  "detection": {
+    "files": ["Cargo.toml", "Cargo.lock"],
+    "extensions": [".rs"]
+  },
+  "watch": {
+    "extensions": [".rs", ".toml", ".md", ".json", ".yaml", ".yml"],
+    "folders": ["src", "tests", "benches", "examples", "docs"],
+    "exclude_folders": ["target", ".cargo", "node_modules", ".git"],
+    "exclude_patterns": ["Cargo.lock", "*.rlib", "*.rmeta", "*.d", "*.log", "*.tmp"]
+  },
+  "backup": {
+    "folders": ["src", "tests", "benches", "examples", "docs"],
+    "files": ["Cargo.toml", "README.md", "LICENSE", "build.rs", "rust-toolchain.toml"]
+  },
+  "max_file_size_kb": 500
+}

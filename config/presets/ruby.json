@@ -1,0 +1,20 @@
+{
+  "name": "Ruby",
+  "id": "ruby",
+  "description": "Ruby projects (Rails, gems)",
+  "detection": {
+    "files": ["Gemfile", "Rakefile", "*.gemspec"],
+    "extensions": [".rb"]
+  },
+  "watch": {
+    "extensions": [".rb", ".erb", ".haml", ".slim", ".rake", ".json", ".yaml", ".yml", ".md"],
+    "folders": ["app", "lib", "config", "db", "spec", "test", "docs"],
+    "exclude_folders": ["vendor", "node_modules", "tmp", "log", "coverage", ".bundle", ".git"],
+    "exclude_patterns": ["Gemfile.lock", "*.log", "*.tmp", "*.bak"]
+  },
+  "backup": {
+    "folders": ["app", "lib", "config", "db", "spec", "test", "docs"],
+    "files": ["Gemfile", "Rakefile", "README.md", "LICENSE", "config.ru"]
+  },
+  "max_file_size_kb": 500
+}

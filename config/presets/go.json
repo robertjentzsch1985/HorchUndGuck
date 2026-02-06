@@ -1,0 +1,20 @@
+{
+  "name": "Go",
+  "id": "go",
+  "description": "Go projects",
+  "detection": {
+    "files": ["go.mod", "go.sum"],
+    "extensions": [".go"]
+  },
+  "watch": {
+    "extensions": [".go", ".mod", ".sum", ".md", ".json", ".yaml", ".yml", ".toml"],
+    "folders": ["cmd", "pkg", "internal", "api", "web", "tests", "test", "docs"],
+    "exclude_folders": ["vendor", "bin", "node_modules", ".git"],
+    "exclude_patterns": ["*.exe", "*.test", "*.out", "*.log", "*.tmp"]
+  },
+  "backup": {
+    "folders": ["cmd", "pkg", "internal", "api", "web", "tests", "test", "docs"],
+    "files": ["go.mod", "go.sum", "Makefile", "README.md", "LICENSE"]
+  },
+  "max_file_size_kb": 500
+}
